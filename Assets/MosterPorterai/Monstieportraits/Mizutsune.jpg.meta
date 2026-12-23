@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: acf7231f6482e7f48a1b57d984ed0a09
+guid: e18eb069fa048fe4d9a38c22a4d9c453
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3412030721458970779
-    second: Pukei-Pukei_0
+      213: 7523259698080564526
+    second: Mizutsune_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -77,7 +77,7 @@ TextureImporter:
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
-    crunchedCompression: 0
+    crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Pukei-Pukei_0
+      name: Mizutsune_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 568
-        height: 1010
+        width: 736
+        height: 1308
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b90284b0dd7f95f20800000000000000
-      internalID: 3412030721458970779
+      spriteID: e25ca11e5dcf76860800000000000000
+      internalID: 7523259698080564526
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Pukei-Pukei_0: 3412030721458970779
+      Mizutsune_0: 7523259698080564526
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

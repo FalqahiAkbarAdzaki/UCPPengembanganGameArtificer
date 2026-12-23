@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 05faee63c3fa28745bc35b9ae18bf756
+guid: f79b4d6ec1f16a941a3a8dd8890d701d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5495583969507600588
-    second: Fatalis_0
+      213: -2008256000441958271
+    second: Arkveld_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -77,7 +77,7 @@ TextureImporter:
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
-    crunchedCompression: 0
+    crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fatalis_0
+      name: Arkveld_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 736
-        height: 973
+        height: 1595
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cc8e4dfd08c344c40800000000000000
-      internalID: 5495583969507600588
+      spriteID: 1804c9bcecd3124e0800000000000000
+      internalID: -2008256000441958271
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Fatalis_0: 5495583969507600588
+      Arkveld_0: -2008256000441958271
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -125,5 +125,22 @@ namespace MHCardGame.UI
         {
             for (int i = t.childCount - 1; i >= 0; i--) Object.Destroy(t.GetChild(i).gameObject);
         }
+
+        public static Image Portrait(Transform parent, MonsterPortraitDatabase db, string monsterName,
+                             float x0, float y0, float x1, float y1,
+                             float pad = 4f, Sprite fallback = null, bool preserveAspect = true)
+        {
+        var img = Panel(parent, "Portrait_" + monsterName, Color.white, x0, y0, x1, y1, pad);
+        img.preserveAspect = preserveAspect;
+
+        var matcher = img.gameObject.AddComponent<MonsterPortraitMatcher>();
+        matcher.database = db;
+        matcher.portraitImage = img;
+        matcher.fallbackSprite = fallback;
+        matcher.testOnStart = false;
+        matcher.ApplyByMonsterName(monsterName);
+
+        return img;
+        }
     }
 }

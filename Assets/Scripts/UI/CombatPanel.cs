@@ -30,12 +30,11 @@ namespace MHCardGame.UI
             Button.onClick.AddListener(onClick);
 
             // Optional portrait: drop a Sprite named after the monster in Assets/Resources/Monsters/ (e.g. Rathalos.png)
-            var sprite = Resources.Load<Sprite>("Monsters/" + unit.Data.Name);
+            var portraitDb = GameController.GetPortraitDb();
             float left = 0.04f;
-            if (sprite != null)
+            if (portraitDb != null && portraitDb.GetPortrait(unit.Data.Name) != null)
             {
-                portrait = UiKit.Panel(rt, "Portrait", Color.white, 0.02f, 0.30f, 0.30f, 0.98f, 4f);
-                portrait.sprite = sprite; portrait.preserveAspect = true;
+                portrait = UiKit.Portrait(rt, portraitDb, unit.Data.Name, 0.02f, 0.30f, 0.30f, 0.98f, 4f);
                 left = 0.32f;
             }
 

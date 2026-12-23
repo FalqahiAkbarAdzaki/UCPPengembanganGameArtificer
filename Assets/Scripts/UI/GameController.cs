@@ -32,6 +32,19 @@ namespace MHCardGame.UI
         Text headerText, promptText, resultText, diceText, logText;
         Button attackBtn, defendBtn, restBtn, cancelBtn;
 
+        static MonsterPortraitDatabase cachedPortraitDb;
+
+public static MonsterPortraitDatabase GetPortraitDb()
+{
+    if (cachedPortraitDb == null)
+    {
+        cachedPortraitDb = Resources.Load<MonsterPortraitDatabase>("MonsterPortraitDB");
+        if (cachedPortraitDb == null)
+            Debug.LogWarning("MonsterPortraitDB tidak ditemukan di Assets/Resources.");
+    }
+    return cachedPortraitDb;
+}
+
         ActionType? pendingAction;
         Combatant pendingTarget;
         bool cancelled;

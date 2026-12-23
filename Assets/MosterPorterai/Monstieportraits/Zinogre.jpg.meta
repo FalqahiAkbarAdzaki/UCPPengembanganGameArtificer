@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e18eb069fa048fe4d9a38c22a4d9c453
+guid: 9e49b693fe5ac1e4d9bc39a138b7cb5c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7523259698080564526
-    second: Mizutsune_0
+      213: -5564499429426853830
+    second: Zinogre_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -77,7 +77,7 @@ TextureImporter:
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
-    crunchedCompression: 0
+    crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Mizutsune_0
+      name: Zinogre_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 736
-        height: 1308
+        height: 1268
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e25ca11e5dcf76860800000000000000
-      internalID: 7523259698080564526
+      spriteID: a38062c304de6c2b0800000000000000
+      internalID: -5564499429426853830
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Mizutsune_0: 7523259698080564526
+      Zinogre_0: -5564499429426853830
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

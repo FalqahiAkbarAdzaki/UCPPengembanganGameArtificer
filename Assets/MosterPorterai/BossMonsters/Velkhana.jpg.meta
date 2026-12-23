@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8c2aab949685f4a41b5f1e9bb7b0cb30
+guid: 5c55d0a90f91ad84593cd99b0db772f0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8608151689379235101
-    second: Rathalos_0
+      213: -760956093768030529
+    second: Velkhana_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -77,7 +77,7 @@ TextureImporter:
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
-    crunchedCompression: 0
+    crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Rathalos_0
+      name: Velkhana_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 735
-        height: 739
+        width: 592
+        height: 1052
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d15c0228a5c467770800000000000000
-      internalID: 8608151689379235101
+      spriteID: fb6a945e67a8075f0800000000000000
+      internalID: -760956093768030529
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Rathalos_0: 8608151689379235101
+      Velkhana_0: -760956093768030529
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

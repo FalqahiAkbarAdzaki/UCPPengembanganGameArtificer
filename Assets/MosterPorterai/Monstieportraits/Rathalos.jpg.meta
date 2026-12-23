@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1d614b53129c63e42a077d244f1a34c4
+guid: 8c2aab949685f4a41b5f1e9bb7b0cb30
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4951015374588057064
-    second: Bazelguese_0
+      213: 8608151689379235101
+    second: Rathalos_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -77,7 +77,7 @@ TextureImporter:
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
-    crunchedCompression: 0
+    crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Bazelguese_0
+      name: Rathalos_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 736
-        height: 736
+        width: 735
+        height: 739
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8e591d7604a85b440800000000000000
-      internalID: 4951015374588057064
+      spriteID: d15c0228a5c467770800000000000000
+      internalID: 8608151689379235101
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Bazelguese_0: 4951015374588057064
+      Rathalos_0: 8608151689379235101
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

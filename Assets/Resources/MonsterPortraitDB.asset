@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 453755dd77a195142bb93187d909dd67, type: 3}
+  m_Name: MonsterPortraitDB
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::MonsterPortraitDatabase
+  entries:
+  - keyName: arkveld
+    sourceFile: Arkveld
+    isBoss: 0
+    portrait: {fileID: -2008256000441958271, guid: f79b4d6ec1f16a941a3a8dd8890d701d, type: 3}
+  - keyName: barioth
+    sourceFile: barioth
+    isBoss: 0
+    portrait: {fileID: 5944782310293943812, guid: 21ec2b477d5dbce459607f67efda6691, type: 3}
+  - keyName: bazelgeuse
+    sourceFile: Bazelgeuse
+    isBoss: 0
+    portrait: {fileID: 4951015374588057064, guid: 1d614b53129c63e42a077d244f1a34c4, type: 3}
+  - keyName: lala barina
+    sourceFile: Lala Barina
+    isBoss: 0
+    portrait: {fileID: 963578440449195006, guid: 89f9a224fe12cd84fbd98c7197d9a56f, type: 3}
+  - keyName: mizutsune
+    sourceFile: Mizutsune
+    isBoss: 0
+    portrait: {fileID: 7523259698080564526, guid: e18eb069fa048fe4d9a38c22a4d9c453, type: 3}
+  - keyName: pukei pukei
+    sourceFile: Pukei-Pukei
+    isBoss: 0
+    portrait: {fileID: 3412030721458970779, guid: acf7231f6482e7f48a1b57d984ed0a09, type: 3}
+  - keyName: rathalos
+    sourceFile: Rathalos
+    isBoss: 0
+    portrait: {fileID: 8608151689379235101, guid: 8c2aab949685f4a41b5f1e9bb7b0cb30, type: 3}
+  - keyName: zinogre
+    sourceFile: Zinogre
+    isBoss: 0
+    portrait: {fileID: -5564499429426853830, guid: 9e49b693fe5ac1e4d9bc39a138b7cb5c, type: 3}
+  - keyName: alatreon
+    sourceFile: Alatreon
+    isBoss: 1
+    portrait: {fileID: -4008789856977568995, guid: 694aa81fde01dd7418a1d08229b1ead6, type: 3}
+  - keyName: fatalis
+    sourceFile: Fatalis
+    isBoss: 1
+    portrait: {fileID: 5495583969507600588, guid: 05faee63c3fa28745bc35b9ae18bf756, type: 3}
+  - keyName: velkhana
+    sourceFile: Velkhana
+    isBoss: 1
+    portrait: {fileID: -760956093768030529, guid: 5c55d0a90f91ad84593cd99b0db772f0, type: 3}
